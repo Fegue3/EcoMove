@@ -25,7 +25,7 @@ describe('Auth Integration (e2e)', () => {
         .post('/auth/signup')
         .send({
           email: 'test@example.com',
-          password: 'Test123!@#',
+          password: 'ncvdjweosnfdjsnflsfnlkds1212121231412',
           name: 'Test User',
         })
         .expect(201)
@@ -40,7 +40,7 @@ describe('Auth Integration (e2e)', () => {
         .post('/auth/signup')
         .send({
           email: 'invalid-email',
-          password: 'Test123!@#',
+          password: 'ncvdjweosnfdjsnflsfnlkds1212121231412',
           name: 'Test User',
         })
         .expect(400);

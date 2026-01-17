@@ -1,6 +1,6 @@
 1.
 Curl
-curl -k -X GET "https://api.metrolisboa.pt:8243/estadoServicoML/1.0.1/tempoEspera/Estacao/todos" -H "accept: application/json" -H "Authorization: Bearer 5ef660f8-24cb-398f-aa4c-f9f5f6755e5c"
+curl -k -X GET "https://api.metrolisboa.pt:8243/estadoServicoML/1.0.1/tempoEspera/Estacao/todos" -H "accept: application/json" -H "Authorization: Bearer (token)"
 Request URL
 https://api.metrolisboa.pt:8243/estadoServicoML/1.0.1/tempoEspera/Estacao/todos
 Server response
